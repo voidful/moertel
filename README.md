@@ -1,3 +1,5 @@
+This fork preserves a profile layout. The introduction, badges and links below describe the [original author](https://github.com/moertel). When adapting the layout, replace account-specific links and badge targets as well as the visible text.
+
 ### Hi, I'm Stefanie! &nbsp;&nbsp;<sup>👾 &#12299;I automate ALL the things. GitOps & DataOps advocate. I test my code. Occasionally, I draw.</sup>
 
 ----
